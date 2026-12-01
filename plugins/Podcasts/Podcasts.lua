@@ -4245,6 +4245,8 @@ local function open_home()
     actions[#actions + 1] = open_podcasts_downloads
     rows[#rows + 1] = { label = tr("Files on SD card"), icon = ICON.download }
     actions[#actions + 1] = open_sd_files
+    rows[#rows + 1] = { label = tr("Manage downloads"), icon = ICON.download }
+    actions[#actions + 1] = open_download_manager
     if #subscriptions > 0 then
         sort_subscriptions()
         -- New counts come from progress state, so Home never loads every catalog.
@@ -4276,8 +4278,6 @@ local function open_home()
     end
     rows[#rows + 1] = { label = tr("Discover podcasts"), icon = ICON.search }
     actions[#actions + 1] = start_search
-    rows[#rows + 1] = { label = tr("Manage downloads"), icon = ICON.download }
-    actions[#actions + 1] = open_download_manager
     rows[#rows + 1] = { label = tr("Manage subscriptions"), icon = ICON.manage }
     actions[#actions + 1] = open_manage_subscriptions
     rows[#rows + 1] = { label = tr("Settings"), icon = ICON.manage }
